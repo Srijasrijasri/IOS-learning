@@ -1,0 +1,28 @@
+import SwiftUI
+
+struct ContentView: View {
+
+    var body: some View {
+
+        VStack(spacing: 20) {
+
+            Text("Welcome to SwiftUI")
+                .font(.largeTitle)
+                .bold()
+
+            Text("Learning iOS Development")
+                .font(.title2)
+                .foregroundColor(.blue)
+
+            Text("SwiftUI is easy to learn")
+                .italic()
+                .underline()
+
+            Text("My First Application")
+                .strikethrough()
+        }
+        .padding()
+    }
+}
+
+    ContentView()
